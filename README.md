@@ -1,3 +1,3 @@
 # Pregel legal pages
 
-The privacy policy and support page of the Pregel iOS app, served with GitHub Pages at https://akarsoft.github.io/pregel-legal/privacy/ and https://akarsoft.github.io/pregel-legal/support/. The source text lives in the app repository (docs/privacy-policy.md, docs/support.md).
+Redirects only. The privacy policy and support page are at https://pregel.app/privacy/ and https://pregel.app/support/, built from the `docs/` folder of the app repository. Older versions of the app still open these addresses, so keep them answering.
